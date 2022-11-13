@@ -32,13 +32,15 @@ Cards in _Guide_ are windows containing scrollable content.
 ![](https://fibery.io/blog/static/9bd7818db06cbaf9a463af50d346c195/1134b/notecards1.png)
 **NoteCards (1984)**
 
-- NoteCards was impleented in LISP and was thus very adaptable. For example, there were more than 50 types of cards (data structures) in the wild.
+- NoteCards was implemented in LISP and was thus very adaptable. For example, there were more than 50 types of cards (data structures) in the wild.
 - Nodes are windows ("cards") which is a clutter nightmare. 
 - A links is tagged by a user-defined label, each having being represented by a different line-style within the "Browser" window:
 ![](https://fibery.io/blog/static/adaf03e425212dbcb7f05a9301401a28/39d76/notecards3.png)
 
 
 ## Webs
+
+Hypertext systems are based on [the Graph data type](Graph) as opposed to the more ubiquitous tree we know from DOMs and wikis. Extensions to the tree, such as facet classification schemes or unidirectional links blur the line towards the Graph. Some systems expose a zoomable graph-view (Intermedia, miro) while others (KMS, HyperCard, www) rely on horizontal cues and navigation facilities at a fixed zoom level. 
 
 ![](https://fibery.io/blog/static/88d69e575da7189cc539f4c1c0c6bb77/41870/intermedia2.png)
 

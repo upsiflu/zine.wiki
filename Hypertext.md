@@ -1,5 +1,3 @@
-# Hypertext
-
 > Sources: 
 > - [Michael Dubakov presents an overview of 80s hypertext tools](https://fibery.io/blog/hypertext-tools-from-the-80s/)
 > - [On the Guide system](https://mprove.de/visionreality/text/2.1.9_guide.html)
